@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+python-multipart
+pillow
+pydantic
+pydantic-settings
+python-dateutil
+mangum
