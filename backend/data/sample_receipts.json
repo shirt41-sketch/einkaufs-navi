@@ -1,0 +1,102 @@
+[
+  {
+    "store_id": 1,
+    "receipt_date": "2026-03-05T10:30:00",
+    "total_amount": 28.47,
+    "items": [
+      {"product_label": "Milbona H-Milch 1,5% 1L", "price": 0.95, "quantity": 2, "unit": "stk"},
+      {"product_label": "Deutsche Markenbutter 250g", "price": 1.99, "quantity": 1},
+      {"product_label": "Combino Spaghetti 500g", "price": 0.59, "quantity": 2},
+      {"product_label": "Bananen", "price": 1.39, "quantity": 1, "unit": "kg"},
+      {"product_label": "Milbona Naturjoghurt 500g", "price": 0.65, "quantity": 2},
+      {"product_label": "Gouda Jung geschnitten 200g", "price": 1.69, "quantity": 1},
+      {"product_label": "Kartoffeln festkochend 2kg", "price": 2.49, "quantity": 1},
+      {"product_label": "Saskia Mineralwasser Classic 1,5L", "price": 0.19, "quantity": 6},
+      {"product_label": "Vollmilchschokolade", "price": 0.89, "quantity": 1},
+      {"product_label": "Toilettenpapier 3-lagig 8er", "price": 2.75, "quantity": 1},
+      {"product_label": "Primadonna Olivenoel Extra 750ml", "price": 4.99, "quantity": 1},
+      {"product_label": "Sonnenblumenoel 1L", "price": 1.49, "quantity": 1}
+    ]
+  },
+  {
+    "store_id": 3,
+    "receipt_date": "2026-03-10T14:15:00",
+    "total_amount": 35.61,
+    "items": [
+      {"product_label": "Ja! Frische Vollmilch 3,5% 1L", "price": 1.15, "quantity": 2},
+      {"product_label": "Kerrygold Butter 250g", "price": 2.39, "quantity": 1},
+      {"product_label": "REWE Beste Wahl Hackfleisch gem. 500g", "price": 3.99, "quantity": 1},
+      {"product_label": "Barilla Spaghetti No.5 500g", "price": 1.39, "quantity": 1},
+      {"product_label": "Aepfel Braeburn 1kg", "price": 2.49, "quantity": 1},
+      {"product_label": "Tomaten Rispen 500g", "price": 1.99, "quantity": 1},
+      {"product_label": "Emmentaler Scheiben 200g", "price": 2.19, "quantity": 1},
+      {"product_label": "Weihenstephan Sahne 200ml", "price": 0.99, "quantity": 1},
+      {"product_label": "REWE Bio Eier Freiland 10er", "price": 3.29, "quantity": 1},
+      {"product_label": "Paprika Mix 3er", "price": 2.49, "quantity": 1},
+      {"product_label": "Zucker 1kg", "price": 1.09, "quantity": 1},
+      {"product_label": "Reis Langkorn 1kg", "price": 1.79, "quantity": 1},
+      {"product_label": "Duschgel Nivea 250ml", "price": 1.49, "quantity": 1}
+    ]
+  },
+  {
+    "store_id": 2,
+    "receipt_date": "2026-03-17T11:00:00",
+    "total_amount": 31.28,
+    "items": [
+      {"product_label": "Milfina H-Milch 1,5% 1L", "price": 0.89, "quantity": 2},
+      {"product_label": "Milsani Markenbutter 250g", "price": 1.89, "quantity": 1},
+      {"product_label": "Metzgerfrisch Hackfleisch gem. 500g", "price": 3.29, "quantity": 1},
+      {"product_label": "Bananen", "price": 1.29, "quantity": 1, "unit": "kg"},
+      {"product_label": "Gut Bio Naturjoghurt 500g", "price": 0.79, "quantity": 2},
+      {"product_label": "Goldaehren Buttertoast 500g", "price": 0.79, "quantity": 1},
+      {"product_label": "Kartoffeln festk. 2,5kg", "price": 2.29, "quantity": 1},
+      {"product_label": "Salatgurke", "price": 0.79, "quantity": 1},
+      {"product_label": "Zwiebeln 1kg", "price": 1.29, "quantity": 1},
+      {"product_label": "Waschmittel Tandil Color 1,5L", "price": 3.99, "quantity": 1},
+      {"product_label": "Chips Paprika 175g", "price": 1.39, "quantity": 1},
+      {"product_label": "Zahnpasta Eurodont 125ml", "price": 0.55, "quantity": 1},
+      {"product_label": "Schlagsahne 200ml", "price": 0.79, "quantity": 1}
+    ]
+  },
+  {
+    "store_id": 4,
+    "receipt_date": "2026-03-24T09:45:00",
+    "total_amount": 42.15,
+    "items": [
+      {"product_label": "EDEKA Frische Vollmilch 3,5% 1L", "price": 1.29, "quantity": 2},
+      {"product_label": "Kerrygold Butter 250g", "price": 2.49, "quantity": 1},
+      {"product_label": "Gouda mittelalt 200g", "price": 2.29, "quantity": 1},
+      {"product_label": "Haehnchenbrust Filet 400g", "price": 4.99, "quantity": 1},
+      {"product_label": "Aepfel Elstar 1kg", "price": 2.79, "quantity": 1},
+      {"product_label": "Tomaten Cherry 250g", "price": 1.69, "quantity": 1},
+      {"product_label": "Spaghetti 500g", "price": 0.89, "quantity": 2},
+      {"product_label": "Orangensaft Direktsaft 1L", "price": 2.49, "quantity": 1},
+      {"product_label": "Vollkornbrot 500g", "price": 1.89, "quantity": 1},
+      {"product_label": "Speisequark 500g", "price": 0.99, "quantity": 1},
+      {"product_label": "TK Pizza Margherita Ristorante", "price": 2.79, "quantity": 1},
+      {"product_label": "Mineralwasser Medium 1,5L", "price": 0.49, "quantity": 6},
+      {"product_label": "Shampoo Head Shoulders 250ml", "price": 2.99, "quantity": 1},
+      {"product_label": "Kuechenrolle 2er Zewa", "price": 1.99, "quantity": 1}
+    ]
+  },
+  {
+    "store_id": 5,
+    "receipt_date": "2026-03-30T16:20:00",
+    "total_amount": 26.73,
+    "items": [
+      {"product_label": "H-Milch 1,5% 1L", "price": 0.95, "quantity": 2},
+      {"product_label": "Butter 250g", "price": 1.95, "quantity": 1},
+      {"product_label": "Bananen", "price": 1.19, "quantity": 1, "unit": "kg"},
+      {"product_label": "Naturjoghurt 500g", "price": 0.69, "quantity": 2},
+      {"product_label": "Eier Freiland 10er", "price": 1.79, "quantity": 1},
+      {"product_label": "Kartoffeln 2kg", "price": 1.99, "quantity": 1},
+      {"product_label": "Wiener Wuerstchen 6er", "price": 1.79, "quantity": 1},
+      {"product_label": "Mehl Type 405 1kg", "price": 0.59, "quantity": 1},
+      {"product_label": "Kochschinken Delikatess 200g", "price": 1.99, "quantity": 1},
+      {"product_label": "Spuelmittel 500ml", "price": 0.99, "quantity": 1},
+      {"product_label": "Gummibaerchen Haribo 200g", "price": 0.99, "quantity": 1},
+      {"product_label": "TK Pommes Frites 1kg", "price": 1.79, "quantity": 1},
+      {"product_label": "Cola 1,5L", "price": 0.99, "quantity": 1}
+    ]
+  }
+]

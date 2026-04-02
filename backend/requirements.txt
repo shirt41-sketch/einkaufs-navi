@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+python-multipart
+pillow
+pytesseract
+pydantic
+pydantic-settings
+python-dateutil
+aiofiles
+httpx
+pytest
+pytest-asyncio
